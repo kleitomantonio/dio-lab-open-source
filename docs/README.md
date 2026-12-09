@@ -32,4 +32,4 @@ docs/
 
 ```
 ## Tecnologias
-![Microsoft Copilot Studio](https://copilotstudio.microsoft.com)
+https://copilotstudio.microsoft.com
