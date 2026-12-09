@@ -21,9 +21,15 @@ docs/
 │   ├── descrecer objetivo e propósito do agente no campo de descrição/
 │   ├── descrecer persona no campo de instruções/
 │   ├── informar base de conhecimento no campo de Knowlegde/
-```
 
+├── Criando um agente baseado em descrição com Inteligência Artificial/
+│   ├── descrecer objetivo e propósito do agente no campo de Descreva seu Agente para Criá-lo/
+
+├── Criando um agente em branco/
+│   ├── descrecer objetivo e propósito do agente no campo de descrição/
+│   ├── descrecer persona no campo de instruções/
+│   ├── informar base de conhecimento no campo de Knowlegde/
+
+```
 ## Tecnologias
-![HTML](https://img.shields.io/badge/HTML-000?style=for-the-badge&logo=html5&logoColor=30A3DC)
-![CSS](https://img.shields.io/badge/CSS-000?style=for-the-badge&logo=css3&logoColor=E94D5F)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=30A3DC)
+![Microsoft Copilot Studio](https://copilotstudio.microsoft.com)
