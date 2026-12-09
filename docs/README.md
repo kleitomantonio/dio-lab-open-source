@@ -13,7 +13,6 @@ Criando seu primeiro Copiloto no Microsoft Copilot Studio
 
 Requisitos:
 Ter uma conta Microsoft 365 para autenticação e desenvolvimento no Copilot Studio.
-Acesso ao Copilot: https://copilotstudio.microsoft.com
 
 ```
 docs/
@@ -32,4 +31,4 @@ docs/
 
 ```
 ## Tecnologias
-https://copilotstudio.microsoft.com
+Acesso ao Copilot: https://copilotstudio.microsoft.com
